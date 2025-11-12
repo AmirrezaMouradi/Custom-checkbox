@@ -15,6 +15,7 @@ label{
     position: relative;
     width: 160px;
     height: 80px;
+    cursor: pointer;
 
 }
 
@@ -57,3 +58,46 @@ label span i {
 label input:checked ~ span i{
     left: 83px;
 }
+
+label span i::before{
+    content: '';
+    width: 12px;
+    height: 12px;
+    position: absolute;
+    top: 19px;
+    left: 13px;
+    border-radius: 50px;
+    background-color: red;
+    box-shadow: 30px 0 0 red;
+    transition: 0.5s;
+}
+
+label input:checked ~ span i::before{
+    box-shadow: 30px 0 0 #25ba25;
+    background-color:#25ba25;
+}
+
+label span i::after{
+    content: '';
+    width: 35px;
+    height: 6px;
+    position: absolute;
+    top: 46px;
+    left: 17px;
+    border-radius: 20px;
+    background-color: red;
+    transition: 0.5s;
+}
+
+label input:checked ~ span i::after{
+    position: absolute;
+    left: 18px;
+    top: 44px;
+    background-color:#25ba25;
+    border-radius: 0;
+    height: 15px;
+    border-bottom-right-radius: 20px;
+    border-bottom-left-radius: 20px;
+}
+
+
