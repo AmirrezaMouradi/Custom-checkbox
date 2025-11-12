@@ -1,0 +1,59 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+label{
+    position: relative;
+    width: 160px;
+    height: 80px;
+
+}
+
+
+label input{
+    position: relative;
+    z-index: 10;
+    appearance: none;
+}
+
+label span{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border-radius: 40px;
+    background-color: red;
+    transition: 0.5s;
+    box-shadow: 0 15px 20px #ff000066 ;
+}
+
+label input:checked ~ span{
+    background-color: #25ba25;
+        box-shadow: 0 15px 20px #25ba2566 ;
+
+}
+
+label span i {
+    width: 72px;
+    height: 72px;
+    position: absolute;
+    top: 4px;
+    left: 6px;
+    background-color: white;
+    border-radius: 50px;
+    transition: 0.5s;
+}
+
+label input:checked ~ span i{
+    left: 83px;
+}
